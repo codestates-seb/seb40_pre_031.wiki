@@ -2,6 +2,6 @@
 - [기획문서 예시](https://github.com/codestates-seb/seb40_pre_031/wiki/%EA%B8%B0%ED%9A%8D%EB%AC%B8%EC%84%9C)
 
 # 팀규칙
-[팀 규칙](https://github.com/codestates-seb/seb40_pre_031/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99#%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [팀 규칙](https://github.com/codestates-seb/seb40_pre_031/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99#%ED%8C%80-%EA%B7%9C%EC%B9%99)
 
 # 기록

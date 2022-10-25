@@ -4,6 +4,7 @@
 ## 팀규칙
 - [팀 규칙](https://github.com/codestates-seb/seb40_pre_031/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99#%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [컨벤션](https://github.com/codestates-seb/seb40_pre_031/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [프론트엔드 코드 컨벤션](https://github.com/codestates-seb/seb40_pre_031/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 기술스택
 - [기술스택](https://github.com/codestates-seb/seb40_pre_031/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)

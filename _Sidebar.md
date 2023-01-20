@@ -10,4 +10,4 @@
 - [기술스택](https://github.com/codestates-seb/seb40_pre_031/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
 ## 시연
-[시연](https://github.com/codestates-seb/seb40_pre_031/wiki/%EC%8B%9C%EC%97%B0)
+- [시연](https://github.com/codestates-seb/seb40_pre_031/wiki/%EC%8B%9C%EC%97%B0)
